@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=760&color=6750A4&lines=Hey%2C+I%27m+VanilleUwU;I+build+clean+UIs+and+useful+tools;Linux-first%2C+design-aware;Debugging+powered+by+snacks" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=760&color=c74a4a&lines=Hey%2C+I%27m+VanilleUwU;I+build+clean+UIs+and+useful+tools;Linux-first%2C+design-aware;Debugging+powered+by+snacks" alt="Typing SVG">
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VanilleUwU&label=Profile%20Views&color=6750A4&style=flat" alt="Visitor counter">
+  <img src="https://komarev.com/ghpvc/?username=VanilleUwU&label=Profile%20Views&color=c74a4a&style=flat" alt="Visitor counter">
 </p>
 
 ---
