@@ -22,7 +22,7 @@
 
 <div align="center">
 
-## 🧰 Tech I enjoy
+## Tech I enjoy
 
 <p align="center">
   <img src="JS.png" alt="JavaScript" width="72">
@@ -44,7 +44,7 @@
 
 <div align="right">
 
-## 🤝 Let’s build
+## Let’s build
 
 Got an idea?  
 A broken setup?  
