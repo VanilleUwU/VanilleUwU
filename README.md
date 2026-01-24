@@ -14,54 +14,9 @@
 
 <div align="left">
 
-# 🧠 VanilleUwU
-
 > Thoughtful software.  
 > Friendly interfaces.  
 > Systems that don’t fight back.
-
-</div>
-
----
-
-<div align="center">
-
-## 📍 What I’m up to
-
-**🛠 Working on**  
-UI polish, micro-interactions, and layout details that *feel right*  
-Small tools that solve real, slightly annoying problems  
-
-**📖 Learning**  
-Design systems & component patterns  
-Linux, networking, containers, and how things work under the hood  
-
-**🚀 Building**  
-Compact projects → usable results  
-Shipped beats perfect  
-
-</div>
-
----
-
-<div align="right">
-
-## 🧬 How I work
-
-**✅ Focus**
-- Clean, readable interfaces  
-- Practical solutions over clever hacks  
-- Fewer steps, clearer outcomes  
-
-**🧪 Experiments**
-- Motion, spacing, visual rhythm  
-- Developer experience improvements  
-- Turning tiny ideas into working prototypes  
-
-**🧩 Values**
-- Clear communication  
-- Honest engineering  
-- Software should be kind to its users  
 
 </div>
 
@@ -98,16 +53,5 @@ A broken setup?
 A bug that *should not* exist?
 
 I’m in — curious, pragmatic, and allergic to unnecessary complexity.
-
-</div>
-
----
-
-<div align="left">
-
-## ✨ Thanks for stopping by
-
-You scrolled all the way down.  
-That already tells me we’ll get along 🤍
 
 </div>
