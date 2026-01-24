@@ -10,8 +10,6 @@
   <img src="https://komarev.com/ghpvc/?username=VanilleUwU&label=Profile%20Views&color=c74a4a&style=flat" alt="Visitor counter">
 </p>
 
----
-
 <div align="left">
 
 > Thoughtful software.  
