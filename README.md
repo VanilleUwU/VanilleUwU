@@ -42,6 +42,18 @@
 
 ---
 
+<div align="left">
+
+## Selected projects
+
+- [Kanso](https://github.com/VanilleUwU/Kanso) — a minimal Android launcher built with Jetpack Compose and Material You.
+- [Peek](https://github.com/VanilleUwU/Peek) — an Android viewer for shared social links.
+- [ColorCalc](https://github.com/VanilleUwU/ColorCalc) — inline previews for calculated HSL colors in VS Code.
+
+</div>
+
+---
+
 <div align="right">
 
 ## Let’s build
